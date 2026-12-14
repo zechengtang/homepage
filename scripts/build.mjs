@@ -171,9 +171,9 @@ const html = `<!DOCTYPE html>
           ${data.institution ? `<li>${icon('building')}<span>${data.institutionUrl ? linked(data.institutionUrl, data.institution) : esc(data.institution)}</span></li>` : ''}
         </ul>
         <ul class="profile-links" aria-label="Academic profiles">
+          ${profileLink('github', 'GitHub', data.github)}
           ${data.email ? `<li>${icon('email')}<a href="${emailUrl}">Email</a></li>` : ''}
           ${profileLink('scholar', 'Scholar', data.scholar)}
-          ${profileLink('github', 'GitHub', data.github)}
         </ul>
       </div>
     </aside>
