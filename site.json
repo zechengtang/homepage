@@ -1,0 +1,97 @@
+{
+  "name": "Zecheng Tang",
+  "pronunciation": "汤泽城",
+  "role": "Master’s Student",
+  "department": "School of Electronic and Computer Engineering",
+  "institution": "Peking University",
+  "email": "zechengtang@stu.pku.edu.cn",
+  "scholar": "https://scholar.google.com/citations?user=1MFp--kAAAAJ",
+  "github": "https://github.com/zechengtang",
+  "photo": "./assets/images/zecheng-tang.jpg",
+  "siteUrl": "https://zechengtang.github.io/homepage/",
+  "description": "Zecheng Tang (汤泽城), master’s student at Peking University. Research on efficient machine learning, sparse attention, and video generation.",
+  "updated": "December 14, 2026",
+  "about": [
+    "I am a master’s student at Peking University, advised by [Prof. Jian Zhang](https://jianzhang.tech/). I also work with [Prof. Wei Li](https://is.nju.edu.cn/lw/main.htm) and [Prof. Yao Yao](https://yoyo000.github.io/) at Nanjing University’s Physical Intelligence Lab (NJU-PIL).",
+    "My research focuses on **Efficient ML**, **Sparse Attention**, and **Video Generation**."
+  ],
+  "news": [
+    {
+      "date": "Dec 2026",
+      "text": "[ComfyUI v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) added native support for [Spark-Attn](https://github.com/Comfy-Org/ComfyUI/pull/17988), the attention method behind Spark-H3."
+    },
+    {
+      "date": "Nov 2026",
+      "text": "We released the [Spark-H3](https://arxiv.org/abs/2611.24256) technical report."
+    },
+    {
+      "date": "Oct 2026",
+      "text": "We released our [ComfyUI implementation of Spark-H3](https://github.com/zechengtang/Spark-H3/releases/tag/comfyui-v0.1.1)."
+    },
+    {
+      "date": "Sep 2026",
+      "text": "We open-sourced [Spark-H3](https://github.com/zechengtang/Spark-H3) on GitHub."
+    }
+  ],
+  "publicationsTitle": "Selected publications",
+  "publications": [
+    {
+      "id": "spark-h3",
+      "title": "Spark-H3: Adaptive Block Sparse Attention for Video Diffusion Models",
+      "authors": [
+        "Zecheng Tang",
+        "Jiaye Fu",
+        "Youtian Lin",
+        "Xinyao Rao",
+        "Liuxuan Sun",
+        "Jian Zhang",
+        "Yao Yao",
+        "Wei Li"
+      ],
+      "equalContributors": 2,
+      "year": 2026,
+      "venue": "arXiv",
+      "type": "Preprint",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2611.24256",
+        "Code": "https://github.com/zechengtang/Spark-H3"
+      }
+    },
+    {
+      "id": "spark3r",
+      "title": "Spark3R: Asymmetric Token Reduction Makes Fast Feed-Forward 3D Reconstruction",
+      "authors": [
+        "Zecheng Tang",
+        "Jiaye Fu",
+        "Qiankun Gao",
+        "Haijie Li",
+        "Yanmin Wu",
+        "Jiaqi Zhang",
+        "Siwei Ma",
+        "Jian Zhang"
+      ],
+      "equalContributors": 2,
+      "year": 2026,
+      "venue": "arXiv",
+      "type": "Preprint",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2605.06270"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "period": "Sep 2024 – Present",
+      "title": "M.S. in Computer Science and Technology",
+      "organization": "Peking University (PKU)",
+      "logo": "./assets/logos/pku.png"
+    },
+    {
+      "period": "Sep 2018 – Jun 2022",
+      "title": "B.S. in Digital Media Technology",
+      "organization": "Beijing University of Posts and Telecommunications (BUPT)",
+      "organizationUrl": "https://www.bupt.edu.cn/",
+      "logo": "./assets/logos/bupt.png"
+    }
+  ]
+}
