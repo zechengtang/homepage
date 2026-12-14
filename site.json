@@ -9,28 +9,24 @@
   "github": "https://github.com/zechengtang",
   "photo": "./assets/images/zecheng-tang.jpg",
   "siteUrl": "https://zechengtang.github.io/homepage/",
-  "description": "Zecheng Tang (汤泽城), master’s student at Peking University. Research on video generation, sparse attention, and 3D reconstruction.",
+  "description": "Zecheng Tang (汤泽城), master’s student at Peking University. Research on AIGC, sparse attention, and 3D reconstruction.",
   "updated": "December 15, 2026",
   "about": [
     "I am a master’s student at Peking University, advised by [Prof. Jian Zhang](https://jianzhang.tech/). I also work with [Prof. Wei Li](https://is.nju.edu.cn/lw/main.htm) and [Prof. Yao Yao](https://yoyo000.github.io/) at Nanjing University’s Physical Intelligence Lab (NJU-PIL)."
   ],
   "researchInterests": [
-    "**Video Gen**. I use 3D geometry to guide camera motion and scene layout in generated videos.",
-    "**Sparse Attention**. I design sparse attention methods to speed up video diffusion models without retraining.",
-    "**3D Reconstruction**. I study how to reconstruct 3D scenes efficiently from long video sequences."
+    "**AIGC**. I explore efficient and controllable methods for video generation and editing, aiming to make high-quality content creation more accessible.",
+    "**Sparse Attention**. I investigate how to adaptively allocate computation across token interactions to accelerate generative models while preserving output fidelity.",
+    "**3D Reconstruction**. I am also exploring efficient 3D reconstruction and its applications in autonomous driving."
   ],
   "news": [
     {
       "date": "Dec 2026",
-      "text": "[ComfyUI v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) added native support for [Spark-Attn](https://github.com/Comfy-Org/ComfyUI/pull/17988), the attention method behind Spark-H3."
+      "text": "Spark-Attn has been officially integrated into [ComfyUI](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) and [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp/pull/2591)!"
     },
     {
       "date": "Nov 2026",
-      "text": "We released the [Spark-H3](https://arxiv.org/abs/2611.24256) technical report."
-    },
-    {
-      "date": "Oct 2026",
-      "text": "We released our [ComfyUI implementation of Spark-H3](https://github.com/zechengtang/Spark-H3/releases/tag/comfyui-v0.1.1)."
+      "text": "We released the [Spark-H3 technical report](https://arxiv.org/abs/2611.24256)."
     },
     {
       "date": "Sep 2026",
