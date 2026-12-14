@@ -89,13 +89,15 @@ main:focus { outline: none; }
 h1 { font-size: 2.125rem; font-weight: 650; letter-spacing: -.045em; line-height: 1.2; margin-bottom: 24px; }
 .biography { font-size: 1.025rem; line-height: 1.85; }
 .biography p, .news-list li, .authors, .experience-organization { text-wrap: pretty; }
-.biography strong { font-weight: 625; color: var(--heading); }
+.biography strong, .research-list strong { font-weight: 625; color: var(--heading); }
 .biography a { white-space: nowrap; }
 .biography p:last-child { margin-bottom: 0; }
 .section { margin-top: 38px; padding-top: 26px; border-top: 1px solid var(--line); }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; margin: 0 0 19px; }
 .section-heading h2 { font-size: 1.35rem; font-weight: 650; letter-spacing: -.03em; line-height: 1.4; margin: 0; }
 .section-link { font-size: .875rem; }
+.research-list { margin: 0; padding-inline-start: 1.3em; line-height: 1.7; text-wrap: pretty; }
+.research-list li + li { margin-top: 8px; }
 .news-list { list-style: none; margin: 0; padding: 0; font-size: 1rem; }
 .news-list li { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 22px; margin-bottom: 14px; line-height: 1.7; }
 .news-list li:last-child { margin-bottom: 0; }
@@ -162,6 +164,7 @@ h1 { font-size: 2.125rem; font-weight: 650; letter-spacing: -.045em; line-height
 
 @media (max-width: 760px) {
   html { scroll-padding-top: 92px; }
+  html:not(.js-ready) .masthead { position: static; }
   .masthead-inner { min-height: 67px; padding: 0 22px; gap: 14px; flex-wrap: wrap; }
   .site-name { font-size: 1.125rem; }
   .theme-button { margin-right: 0; }

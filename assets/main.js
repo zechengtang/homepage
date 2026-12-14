@@ -69,6 +69,7 @@
       count.textContent = `${visible} publication${visible === 1 ? '' : 's'}`;
       const note = document.querySelector('.contribution-note');
       if (note) note.hidden = !papers.some(paper => !paper.hidden && paper.querySelector('.authors sup'));
+      setActive('publications');
     }));
   }
 
@@ -85,7 +86,8 @@
       // A short page can reach its end before the requested section reaches the header.
       const target = trackedSections.find(section => '#' + section.id === location.hash);
       const offset = parseFloat(getComputedStyle(root).scrollPaddingTop) || 0;
-      if (target && target.getBoundingClientRect().top >= offset - 4) current = target.id;
+      if (tools?.contains(document.activeElement) && tools.getBoundingClientRect().bottom > offset) current = 'publications';
+      else if (target && target.getBoundingClientRect().top >= offset - 4) current = target.id;
       else if (window.scrollY > 4) current = trackedSections.at(-1)?.id;
     }
     if (current) setActive(current);

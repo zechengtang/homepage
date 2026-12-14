@@ -9,11 +9,15 @@
   "github": "https://github.com/zechengtang",
   "photo": "./assets/images/zecheng-tang.jpg",
   "siteUrl": "https://zechengtang.github.io/homepage/",
-  "description": "Zecheng Tang (汤泽城), master’s student at Peking University. Research on efficient machine learning, sparse attention, and video generation.",
-  "updated": "December 14, 2026",
+  "description": "Zecheng Tang (汤泽城), master’s student at Peking University. Research on video generation, sparse attention, and 3D reconstruction.",
+  "updated": "December 15, 2026",
   "about": [
-    "I am a master’s student at Peking University, advised by [Prof. Jian Zhang](https://jianzhang.tech/). I also work with [Prof. Wei Li](https://is.nju.edu.cn/lw/main.htm) and [Prof. Yao Yao](https://yoyo000.github.io/) at Nanjing University’s Physical Intelligence Lab (NJU-PIL).",
-    "My research focuses on **Efficient ML**, **Sparse Attention**, and **Video Generation**."
+    "I am a master’s student at Peking University, advised by [Prof. Jian Zhang](https://jianzhang.tech/). I also work with [Prof. Wei Li](https://is.nju.edu.cn/lw/main.htm) and [Prof. Yao Yao](https://yoyo000.github.io/) at Nanjing University’s Physical Intelligence Lab (NJU-PIL)."
+  ],
+  "researchInterests": [
+    "**Video Gen**. I use 3D geometry to guide camera motion and scene layout in generated videos.",
+    "**Sparse Attention**. I design sparse attention methods to speed up video diffusion models without retraining.",
+    "**3D Reconstruction**. I study how to reconstruct 3D scenes efficiently from long video sequences."
   ],
   "news": [
     {
@@ -76,6 +80,28 @@
       "type": "Preprint",
       "links": {
         "Paper": "https://arxiv.org/abs/2605.06270"
+      }
+    },
+    {
+      "id": "omniguard",
+      "title": "OmniGuard: Hybrid Manipulation Localization via Augmented Versatile Deep Image Watermarking",
+      "authors": [
+        "Xuanyu Zhang",
+        "Zecheng Tang",
+        "Zhipei Xu",
+        "Runyi Li",
+        "Youmin Xu",
+        "Bin Chen",
+        "Feng Gao",
+        "Jian Zhang"
+      ],
+      "equalContributors": 3,
+      "year": 2025,
+      "venue": "CVPR 2025",
+      "type": "Conference",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2412.01615",
+        "Code": "https://github.com/xuanyuzhang21/OmniGuard"
       }
     }
   ],

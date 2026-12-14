@@ -55,6 +55,11 @@ function richText(value) {
   return html + esc(value.slice(index));
 }
 
+const research = data.researchInterests?.length ? `<section id="research" class="section" aria-labelledby="research-title">
+  <div class="section-heading"><h2 id="research-title">Research Interests</h2></div>
+  <ul class="research-list">${data.researchInterests.map(item => `<li>${richText(item)}</li>`).join('')}</ul>
+</section>` : '';
+
 const news = data.news.length ? `<section id="news" class="section news-section" aria-labelledby="news-title">
   <div class="section-heading"><h2 id="news-title">News</h2></div>
   <ul class="news-list">${data.news.map(item => `<li>
@@ -117,6 +122,7 @@ const experience = data.experience.length ? `<section id="experience" class="sec
 
 const navigation = [
   ['about', 'About'],
+  ...(research ? [['research', 'Research']] : []),
   ...(news ? [['news', 'News']] : []),
   ...(publications ? [['publications', 'Publications']] : []),
   ...(experience ? [['experience', 'Experience']] : []),
@@ -177,6 +183,7 @@ const html = `<!DOCTYPE html>
         <h1 id="about-title">About me</h1>
         <div class="biography">${(data.about || []).map(p => `<p>${richText(p)}</p>`).join('')}</div>
       </section>
+      ${research}
       ${news}
       ${publications}
       ${experience}
