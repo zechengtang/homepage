@@ -101,6 +101,7 @@ h1 { font-size: 2.125rem; font-weight: 650; letter-spacing: -.045em; line-height
 .news-list { list-style: none; margin: 0; padding: 0; font-size: 1rem; }
 .news-list li { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 22px; margin-bottom: 14px; line-height: 1.7; }
 .news-list li:last-child { margin-bottom: 0; }
+.news-list a { display: inline-block; max-width: 100%; }
 .news-date { color: var(--muted); font-size: .875rem; padding-top: 2px; font-variant-numeric: tabular-nums; }
 .publication-tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; margin: 0 0 20px; }
 .publication-filters { display: flex; flex-wrap: wrap; gap: 6px; }

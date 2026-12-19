@@ -10,7 +10,7 @@
   "photo": "./assets/images/zecheng-tang.jpg",
   "siteUrl": "https://zechengtang.github.io/homepage/",
   "description": "Zecheng Tang (汤泽城), master’s student at Peking University. Research on AIGC, sparse attention, and 3D reconstruction.",
-  "updated": "December 15, 2026",
+  "updated": "December 19, 2026",
   "about": [
     "I am a master’s student at Peking University, advised by [Prof. Jian Zhang](https://jianzhang.tech/). I also work with [Prof. Wei Li](https://is.nju.edu.cn/lw/main.htm) and [Prof. Yao Yao](https://yoyo000.github.io/) at Nanjing University’s Physical Intelligence Lab (NJU-PIL)."
   ],
@@ -22,7 +22,11 @@
   "news": [
     {
       "date": "Dec 2026",
-      "text": "Spark-Attn has been officially integrated into [ComfyUI](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) and [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp/pull/2591)!"
+      "text": "Spark-Attn, the attention method behind [Spark-H3](https://zechengtang.github.io/Spark-H3/), was officially integrated into [ComfyUI](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) and [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp/pull/2591)!"
+    },
+    {
+      "date": "Nov 2026",
+      "text": "Spark-Attn was adopted as the default sparse attention method in [Tela](https://github.com/sfumato-ai/tela)."
     },
     {
       "date": "Nov 2026",
